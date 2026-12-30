@@ -60,7 +60,7 @@ Settings, scan results and History are kept on your device. Cloud sign-ins are k
 
 - **A cloud drive's sign-in:** remove the account in Swabbie. On iPhone, iPad and Mac, do this before you delete the app, because the keychain can outlast it.
 - **Everything else Swabbie keeps:** delete the app. On Mac, also delete the Swabbie folder in Library, Application Support, the `io.github.devitoc.swabbie` file in Library, Preferences, and the Swabbie folder in iCloud Drive if you turned on either iCloud feature.
-- **Files you removed:** they stay in the trash or Recently Deleted until it's emptied, which phones and most cloud drives do after about 30 days. Swabbie asks first if something would be deleted for good.
+- **Files you removed:** they stay in the trash or Recently Deleted until it's emptied, which phones and most cloud drives do after about 30 days. Swabbie asks first if something would be deleted permanently.
 
 The developer has no copy of anything, so there's nothing else to delete.
 
