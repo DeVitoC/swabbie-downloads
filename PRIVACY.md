@@ -12,7 +12,7 @@ Last updated December 29, 2026. This covers the Swabbie apps for iPhone, iPad, M
 | Files | Android and Mac. On iPhone and iPad, only folders you choose | To find big files, old files and copies, and to remove what you pick |
 | Contacts, only if you open that tool | iPhone, iPad and Android | To find duplicates, and to merge or remove the ones you pick |
 | Installed apps, their size and last use | Mac and Android | To show which apps you could uninstall |
-| Each app's mobile data and permissions | Android | To help you decide which apps to keep |
+| Each app's data use and permissions | Android | To help you decide which apps to keep |
 | Free space, and on Mac and Android also memory, battery and network | All | To show how the device is doing |
 | What you copy, only if you turn on Clipboard History | Mac | To let you paste it again. It's never saved, and it's gone when Swabbie quits |
 | Crash and freeze reports made by macOS | Mac | To explain why the Mac froze or restarted |
